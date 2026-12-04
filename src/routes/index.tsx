@@ -261,7 +261,7 @@ const salvarEdicao = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <Toaster />
+      <Toaster position="top-center" duration={2000} />
       <header className="border-b border-border bg-card">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-6 py-5">
           <div className="flex size-10 items-center justify-center rounded-md bg-primary text-primary-foreground">
